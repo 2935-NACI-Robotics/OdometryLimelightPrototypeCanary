@@ -17,3 +17,4 @@ Tests WPILib swerve odometry alongside verified Limelight robot poses (X, Y, and
 - `getPose()` returns a verified vision pose, or empty when unavailable. `getLatestMeasurement()` also provides its timestamp and uncertainty for future WPILib fusion.
 - Uses camera **`limelight-naci`**. Keep the correct field map and camera mounting settings, and **enable JSON output** in the pipeline's Output tab for tag agreement checks.
 - Validation thresholds live in `Constants.java` and need field tuning. Status and pose values appear under `Limelight/` on the dashboard.
+- The limelight now lines up with the built-in odometry which removes the need for a pose translator.
